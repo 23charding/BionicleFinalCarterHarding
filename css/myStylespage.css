@@ -1,0 +1,84 @@
+body {
+    background-image: url("../assets/img/Bionicle\ Landscape.webp"); /* change filename if needed */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* dark overlay feel */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 10, 10, 0.45);
+    z-index: -1;
+}
+
+/* main custom title look */
+.bionicle-title {
+    color: #d9a441;
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+/* subtitle / paragraph style */
+.bionicle-text {
+    color: #e8e0cf;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* container for each of the 4 sections */
+.bionicle-box {
+    background: linear-gradient(rgba(40, 40, 40, 0.92), rgba(15, 15, 15, 0.92));
+    border: 3px solid #8b5e34;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 30px 0;
+    box-shadow: 0 0 18px rgba(217, 164, 65, 0.35);
+    text-align: center;
+}
+
+/* hover effect for more futuristic energy */
+.bionicle-box:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease;
+    box-shadow: 0 0 24px rgba(255, 140, 0, 0.55);
+}
+
+/* link style */
+.bionicle-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* list styling */
+.bionicle-list {
+    color: #f0e6d2;
+    font-family: "Trebuchet MS", sans-serif;
+    text-align: left;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* different elemental accent colors for the 4 sections */
+.history-theme {
+    border-color: #c89b3c;
+}
+
+.media-theme {
+    border-color: #3c78c8;
+}
+
+.shop-theme {
+    border-color: #5fa85f;
+}
+
+.community-theme {
+    border-color: #c84a3c;
+}
